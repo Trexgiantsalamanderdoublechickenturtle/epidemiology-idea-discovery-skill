@@ -1,0 +1,15 @@
+[
+  {"id": 1, "name": "Exposure-only input", "expected": "valid"},
+  {"id": 2, "name": "Outcome-only input", "expected": "valid"},
+  {"id": 3, "name": "Exposure plus Outcome", "expected": "valid"},
+  {"id": 4, "name": "Missing topic", "expected": "follow-up required"},
+  {"id": 5, "name": "Multiple exposures or outcomes", "expected": "choose one primary concept"},
+  {"id": 6, "name": "Same association under different labels", "expected": "not falsely novel"},
+  {"id": 7, "name": "New population replication", "expected": "may pass Population Gap"},
+  {"id": 8, "name": "New dataset with overlapping population", "expected": "qualify independent contribution"},
+  {"id": 9, "name": "Conflicting results", "expected": "retain as research opportunity"},
+  {"id": 10, "name": "Review plus included primary studies", "expected": "avoid double counting"},
+  {"id": 11, "name": "Abstract-only evidence", "expected": "preserve evidence level"},
+  {"id": 12, "name": "Web of Science unavailable", "expected": "disclose limitation"},
+  {"id": 13, "name": "No candidate passes", "expected": "do not force recommendations"}
+]

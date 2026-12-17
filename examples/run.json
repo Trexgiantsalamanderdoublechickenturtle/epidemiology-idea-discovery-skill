@@ -1,0 +1,44 @@
+{
+  "execution_date": "2026-12-17",
+  "search_period": 10,
+  "exposure": "dietary sodium",
+  "outcome": "hypertension",
+  "dataset": "requires dataset codebook confirmation",
+  "concept_dictionary": {
+    "Dietary sodium": ["sodium intake", "salt intake"],
+    "Hypertension": ["high blood pressure"]
+  },
+  "source_status": {
+    "PubMed": "available_not_searched",
+    "Web of Science": "unavailable",
+    "citation tracking": "unavailable",
+    "full text": "abstract only"
+  },
+  "records": [
+    {
+      "record_id": "FIX-PUB-001",
+      "pmid": "fixture-001",
+      "title": "Synthetic fixture record for helper validation",
+      "year": 2026,
+      "publication_type": "original study",
+      "exposure": "salt intake",
+      "outcome": "high blood pressure",
+      "direction": "positive",
+      "full_text_status": "abstract only",
+      "cohort_or_dataset": "synthetic fixture"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "FIX-IDEA-001",
+      "title": "Synthetic population validation fixture",
+      "gap_category": "Population",
+      "research_question": "Does the association transport to an underrepresented population?",
+      "exposure": "Dietary sodium",
+      "outcome": "Hypertension",
+      "population": "underrepresented population",
+      "population_contribution": "external validation",
+      "dataset_contribution": "independent measurement"
+    }
+  ]
+}

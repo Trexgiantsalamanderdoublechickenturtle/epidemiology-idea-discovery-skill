@@ -1,0 +1,4 @@
+interface:
+  display_name: "Epidemiological Idea Discovery"
+  short_description: "Map evidence and evaluate epidemiological research ideas, including outcome-only exposure discovery"
+  default_prompt: "Find and evaluate epidemiological research ideas from one exposure, one outcome, or both. If I provide only a disease, help me identify exposures that are worth investigating."

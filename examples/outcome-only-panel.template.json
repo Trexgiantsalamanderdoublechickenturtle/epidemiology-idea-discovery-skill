@@ -1,0 +1,25 @@
+{
+  "outcome_terms": ["example outcome", "example condition"],
+  "concepts": [
+    {
+      "concept": "Example exposure A",
+      "terms": ["example exposure A", "example exposure A synonym"],
+      "rationale": "Replace with an exposure domain identified from recent reviews and preliminary searches.",
+      "feasibility": "requires dataset codebook confirmation"
+    },
+    {
+      "concept": "Example exposure B",
+      "terms": ["example exposure B"],
+      "rationale": "Replace with an exposure domain you want the deterministic screen to check.",
+      "feasibility": "requires dataset codebook confirmation",
+      "candidate": {
+        "title": "Example supplied candidate (replace before use)",
+        "gap_category": "Population",
+        "research_question": "Example PECO question.",
+        "population": "example underrepresented population",
+        "population_contribution": "Replace with a real, evidence-based contribution.",
+        "novelty_basis": "Example only; population contribution must be justified"
+      }
+    }
+  ]
+}
