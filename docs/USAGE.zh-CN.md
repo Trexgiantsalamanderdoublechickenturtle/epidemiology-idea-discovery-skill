@@ -183,12 +183,3 @@ Population Gap 可以是有效的研究方向。需要说明目标人群是否�
 ### 没有候选通过
 
 报告“没有候选通过筛选”并列出原因。不要为了满足数量要求而补充弱候选。
-
-## 发布到 GitHub 前检查
-
-```bash
-python -m unittest discover -s tests -v
-python scripts/validate_skill.py .
-```
-
-发布前移除运行生成的临时输出和任何凭据。不要将 API key、机构 Cookie、访问令牌或私有数据提交到仓库。
